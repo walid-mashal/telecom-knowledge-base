@@ -91,6 +91,8 @@ Please leave a ⭐ if you find this resource helpful. Feel free to submit a pull
 - [SDR (Special Drawing Rights)](#sdr-special-drawing-rights)
 - [SIM Boxing](#sim-boxing)
 - [Embedded SIM (eSIM)](#embedded-sim-esim)
+- [Mobile Terminal (MT)](#mobile-terminal-mt)
+- [Very Small Aperture Terminal (VSAT)](#very-small-aperture-terminal-vsat)
 
 
 ## MNO (Mobile Network Operator)
@@ -685,6 +687,7 @@ The call is routed via the telecom network to the VoIP provider, then sent over 
 The SIM box uses a local Afghan SIM card to place the call to the receiver.
 The receiver sees a local number, unaware that the call originated from the UK.
 
+
 ## Embedded SIM (eSIM) 
 
 eSIM is a telecom technology that replaces the traditional physical SIM card with a built-in, remotely programmable SIM. 
@@ -697,5 +700,21 @@ It allows users and devices to securely connect to mobile networks without inser
 | Multiple profiles per device | Operator-dependent switching policies |
 | Dual SIM without extra hardware | Less physical user control |
 | More secure (non-removable) | Low user awareness in some markets |
+
+
+## Mobile Terminal (MT)
+
+A Mobile Terminal (MT) is a user equipment in a mobile telecommunications system, such as a mobile phone, smartphone, 
+or any device capable of wireless communication. Its primary function is to transmit and receive signals over a wireless 
+access network. 
+
+
+## Very Small Aperture Terminal (VSAT)
+
+A Very Small Aperture Terminal (VSAT) is a two-way satellite ground station with a small dish antenna (typically 0.75 to 2.4 meters) 
+used for data, voice, and video communication. It connects remote, isolated locations to a central hub via geostationary satellites, 
+bypassing the need for traditional terrestrial infrastructure like cables or fiber. Widely used for ATMs, maritime, mining, and 
+rural internet, VSAT enables reliable, rapid-deployment communication in areas where ground networks are unavailable or unreliable.
+
 
 
