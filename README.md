@@ -6,27 +6,30 @@ Please leave a ⭐ if you find this resource helpful. Feel free to submit a pull
 
 ## Table of Contents
 
-- [Mobile Network Operator (MNO)](#mno-mobile-network-operator)  
-- [Voucher Card (VC)](#voucher-card-vc)  
-- [Short Message Service (SMS)](#short-message-service-sms)  
-- [Short Message Service Center (SMSC)](#short-message-service-center-smsc)  
-- [Multimedia Messaging Service (MMS)](#multimedia-messaging-service-mms) 
-- [Electronic Voucher (EV)](#electronic-voucher-ev)  
+- [MNO (Mobile Network Operator)](#mno-mobile-network-operator)
+- [Voucher Card (VC)](#voucher-card-vc)
+- [Short Message Service (SMS)](#short-message-service-sms)
+- [SMPP (Short Message Peer-to-Peer)](#smpp-short-message-peer-to-peer)
+- [Short Message Service Center (SMSC)](#short-message-service-center-smsc)
+- [Multimedia Messaging Service Center (MMSC)](#multimedia-messaging-service-center-mmsc)
+- [Multimedia Messaging Service (MMS)](#multimedia-messaging-service-mms)
+- [Electronic Voucher (EV)](#electronic-voucher-ev)
 - [Postpaid Virtual Card](#postpaid-virtual-card)
-- [SIM (Subscriber Identity Module)](#sim-subscriber-identity-module)  
-- [MS (Mobile Station)](#ms-mobile-station) 
-- [MSISDN (Mobile Station International Subscriber Directory Number)](#msisdn-mobile-station-international-subscriber-directory-number)  
-- [Value Added Services (VAS)](#value-added-services-vas)  
-- [Short Code](#short-code)  
-- [On-Net](#on-net)  
-- [Off-Net](#off-net)  
-- [Number Normalization](#number-normalization)  
-- [CRBT (Caller Ring Back Tone)](#crbt-caller-ring-back-tone)  
-- [EVD (Electronic Voucher Distribution)](#evd-electronic-voucher-distribution)  
-- [Denomination](#denomination)  
-- [CDR (Call Detail Record)](#cdr-call-detail-record)  
-- [Rated CDR](#rated-cdr)  
-- [XDR (eXtended Detail Record)](#xdr-extended-detail-record)  
+- [ICCID (Integrated Circuit Card Identifier)](#iccid-integrated-circuit-card-identifier)
+- [SIM (Subscriber Identity Module)](#sim-subscriber-identity-module)
+- [MS (Mobile Station)](#ms-mobile-station)
+- [MSISDN (Mobile Station International Subscriber Directory Number)](#msisdn-mobile-station-international-subscriber-directory-number)
+- [Value Added Services (VAS)](#value-added-services-vas)
+- [Short Code](#short-code)
+- [On-Net](#on-net)
+- [Off-Net](#off-net)
+- [Number Normalization](#number-normalization)
+- [CRBT (Caller Ring Back Tone)](#crbt-caller-ring-back-tone)
+- [EVD (Electronic Voucher Distribution)](#evd-electronic-voucher-distribution)
+- [Denomination](#denomination)
+- [CDR (Call Detail Record)](#cdr-call-detail-record)
+- [Rated CDR](#rated-cdr)
+- [XDR (eXtended Detail Record)](#xdr-extended-detail-record)
 - [EDR (Event Detail Record)](#edr-event-detail-record)
 - [2G Networks](#2g-networks)
 - [2.5G Networks / GPRS (General Packet Radio Service)](#25g-networks--gprs-general-packet-radio-service)
@@ -34,62 +37,71 @@ Please leave a ⭐ if you find this resource helpful. Feel free to submit a pull
 - [4G Networks / LTE (Long-Term Evolution)](#4g-networks--lte-long-term-evolution)
 - [5G Networks](#5g-networks)
 - [RAT (Radio Access Technology)](#rat-radio-access-technology)
+- [SIP (Session Initiation Protocol)](#sip-session-initiation-protocol)
 - [VoIP (Voice over Internet Protocol)](#voip-voice-over-internet-protocol)
+- [VoLTE (Voice over LTE)](#volte-voice-over-lte)
 - [HSPA+ (Evolved High-Speed Packet Access)](#hspa-evolved-high-speed-packet-access)
-- [IMSI (International Mobile Subscriber Identity)](#imsi-international-mobile-subscriber-identity)  
-- [Country Code vs Mobile Country Code](#country-code-vs-mobile-country-code)  
-- [MNC (Mobile Network Code)](#mnc-mobile-network-code)  
-- [MSIN (Mobile Subscriber Identification Number)](#msin-mobile-subscriber-identification-number)  
-- [IVR (Interactive Voice Response)](#ivr-interactive-voice-response)  
-- [NOC (Network Operation Center)](#noc-network-operation-center)  
-- [Base Station](#base-station)  
-- [Billing Pulse](#billing-pulse)  
+- [MSI (Mobile Subscriber Identity)](#msi-mobile-subscriber-identity)
+- [IMSI (International Mobile Subscriber Identity)](#imsi-international-mobile-subscriber-identity)
+- [Country Code vs Mobile Country Code](#country-code-vs-mobile-country-code)
+- [MNC (Mobile Network Code)](#mnc-mobile-network-code)
+- [MSIN (Mobile Subscriber Identification Number)](#msin-mobile-subscriber-identification-number)
+- [IVR (Interactive Voice Response)](#ivr-interactive-voice-response)
+- [NOC (Network Operation Center)](#noc-network-operation-center)
+- [Base Station](#base-station)
+- [Billing Pulse](#billing-pulse)
+- [MEI (Mobile Equipment Identity)](#mei-mobile-equipment-identity)
 - [IMEI (International Mobile Equipment Identity)](#imei-international-mobile-equipment-identity)
-- [EIR (Equipment Identity Register)](#eir-equipment-identity-register)  
-- [MNP (Mobile Number Portability)](#mnp-mobile-number-portability)  
-- [IN (Intelligent Network)](#in-intelligent-network)  
-- [SGSN (Serving GPRS Support Node)](#sgsn-serving-gprs-support-node)  
-- [GGSN (Gateway GPRS Support Node)](#ggsn-gateway-gprs-support-node)  
-- [SGW (Serving Gateway)](#sgw-serving-gateway)  
-- [PGW (Packet Gateway)](#pgw-packet-gateway)  
-- [3G vs 4G Core Comparison](#3g-vs-4g-core-comparison)  
-- [IGW (International Gateway)](#igw-international-gateway)  
-- [Interconnect DRs (Detailed Records)](#interconnect-drs-detailed-records)  
-- [PBX (Private Branch Exchange)](#pbx-private-branch-exchange)  
-- [BTS (Base Transceiver Station)](#bts-base-transceiver-station)  
+- [EIR (Equipment Identity Register)](#eir-equipment-identity-register)
+- [MNP (Mobile Number Portability)](#mnp-mobile-number-portability)
+- [CAMEL Service Levels (Phases)](#camel-service-levels-phases)
+- [IN (Intelligent Network)](#in-intelligent-network)
+- [PDP (Packet Data Protocol) Context](#pdp-packet-data-protocol-context)
+- [SGSN (Serving GPRS Support Node)](#sgsn-serving-gprs-support-node)
+- [GGSN (Gateway GPRS Support Node)](#ggsn-gateway-gprs-support-node)
+- [SGW (Serving Gateway)](#sgw-serving-gateway)
+- [PGW (Packet Gateway)](#pgw-packet-gateway)
+- [PSTN (Public Switched Telephone Network)](#pstn-public-switched-telephone-network)
+- [IGW (International Gateway)](#igw-international-gateway)
+- [Interconnect DRs (Detailed Records)](#interconnect-drs-detailed-records)
+- [PBX (Private Branch Exchange)](#pbx-private-branch-exchange)
+- [Base Station Controller (BSC)](#base-station-controller-bsc)
+- [BTS (Base Transceiver Station)](#bts-base-transceiver-station)
 - [Node B](#node-b)
 - [eNodeB](#enodeb)
 - [gNodeB](#gnodeb)
 - [RNC (Radio Network Controller)](#rnc-radio-network-controller)
-- [Unified Communications (UC)](#unified-communications-uc)  
-- [CDMA (Code Division Multiple Access)](#cdma-code-division-multiple-access)  
-- [GSM (Global System for Mobile Communications)](#gsm-global-system-for-mobile-communications)  
-- [Inbound Roamer (Inroamer)](#inbound-roamer-inroamer)  
-- [Outbound Roamer (Outroamer)](#outbound-roamer-outroamer) 
-- [MSRN (Mobile Station Roaming Number)](#msrn-mobile-station-roaming-number) 
-- [TAP (Transferred Account Procedure) Files](#tap-transferred-account-procedure-files) 
+- [Unified Communications (UC)](#unified-communications-uc)
+- [CDMA (Code Division Multiple Access)](#cdma-code-division-multiple-access)
+- [GSM (Global System for Mobile Communications)](#gsm-global-system-for-mobile-communications)
+- [Inbound Roamer (Inroamer)](#inbound-roamer-inroamer)
+- [Outbound Roamer (Outroamer)](#outbound-roamer-outroamer)
+- [MSRN (Mobile Station Roaming Number)](#msrn-mobile-station-roaming-number)
+- [TAP (Transferred Account Procedure) Files](#tap-transferred-account-procedure-files)
 - [RAP (Returned Account Procedure) Files](#rap-returned-account-procedure-files)
-- [VLR (Visitor Location Register)](#vlr-visitor-location-register)    
-- [MSC (Mobile Switching Center)](#msc-mobile-switching-center)  
-- [Gateway Mobile Switching Center (GMSC)](#gateway-mobile-switching-center-gmsc)  
-- [VOMS (Voucher Management System)](#voms-voucher-management-system)  
-- [OCS (Online Charging System)](#ocs-online-charging-system)  
-- [Reconciliation Types](#reconciliation-types)  
-- [PCRF (Policy and Charging Rules Function)](#pcrf-policy-and-charging-rules-function)  
-- [CRM (Customer Relationship Management)](#crm-customer-relationship-management)  
-- [HLR (Home Location Register)](#hlr-home-location-register)  
+- [VLR (Visitor Location Register)](#vlr-visitor-location-register)
+- [MSC (Mobile Switching Center)](#msc-mobile-switching-center)
+- [Gateway Mobile Switching Center (GMSC)](#gateway-mobile-switching-center-gmsc)
+- [VOMS (Voucher Management System)](#voms-voucher-management-system)
+- [OCS (Online Charging System)](#ocs-online-charging-system)
+- [Reconciliation Types](#reconciliation-types)
+- [PCRF (Policy and Charging Rules Function)](#pcrf-policy-and-charging-rules-function)
+- [CRM (Customer Relationship Management)](#crm-customer-relationship-management)
+- [Service Data Point (SDP)](#service-data-point-sdp)
+- [HLR (Home Location Register)](#hlr-home-location-register)
+- [IMS (IP Multimedia Subsystem)](#ims-ip-multimedia-subsystem)
 - [HSS (Home Subscriber Server)](#hss-home-subscriber-server)
 - [Key Differences between HLR and HSS](#key-differences-between-hlr-and-hss)
 - [Churn Rate](#churn-rate)
 - [E1](#e1)
 - [T1](#t1)
-- [CPaaS (Communications Platform as a Service)](#cpaas-communications-platform-as-a-service) 
-- [EBU (Enterprise Business Unit)](#enterprise-business-unit-ebu)
-- [CBU (Consumer Business Unit)](#consumer-business-unit-cbu)
+- [CPaaS (Communications Platform as a Service)](#cpaas-communications-platform-as-a-service)
+- [Enterprise Business Unit (EBU)](#enterprise-business-unit-ebu)
+- [Consumer Business Unit (CBU)](#consumer-business-unit-cbu)
 - [Trunk](#trunk)
 - [Trunk Group](#trunk-group)
 - [SDR (Special Drawing Rights)](#sdr-special-drawing-rights)
-- [SIM Boxing](#sim-boxing)
+- [SIM boxing](#sim-boxing)
 - [Embedded SIM (eSIM)](#embedded-sim-esim)
 - [Mobile Terminal (MT)](#mobile-terminal-mt)
 - [Very Small Aperture Terminal (VSAT)](#very-small-aperture-terminal-vsat)
@@ -100,7 +112,7 @@ Please leave a ⭐ if you find this resource helpful. Feel free to submit a pull
 A Mobile Network Operator (MNO) is a company that provides wireless communication services to users. It owns or controls the infrastructure (e.g., cell towers) and offers services like voice calls, SMS, and mobile internet.  
 
 **Examples:** 
-- Afghanistan: MTN, Roshan, Etisalat
+- Afghanistan: ATOMA (formerly MTN), Roshan, Etisalat
 - United States: Verizon, AT&T, T-Mobile
 - India: Jio, Airtel, Vi (Vodafone Idea)
 
@@ -115,9 +127,21 @@ A prepaid card used to top up mobile account balances for services such as calls
 SMS stands for Short Message Service, the standard text messaging service used in mobile networks. Each SMS can carry up to 160 characters (using GSM 7-bit encoding) or fewer characters if using other encodings like UCS-2 (for non-Latin scripts).
 
 
+## SMPP (Short Message Peer-to-Peer)
+
+Short Message Peer-to-Peer (SMPP) is a protocol used to exchange SMS messages and related information between external applications and SMS service centers or SMS gateways. It is commonly used by messaging providers, enterprises, and application platforms to submit outbound messages, receive inbound messages, and obtain delivery status reports.
+
+SMPP is an application-to-network messaging interface; it is not the same thing as SMS itself or the SMSC that stores and forwards messages.
+
+
 ## Short Message Service Center (SMSC)
 
 SMSC is a vital network component that stores, forwards, and redirects all SMS (Short Message Service) messages between mobile phones and the network. It acts as a central hub, ensuring messages reach their intended recipients, even if they are not immediately available. 
+
+
+## Multimedia Messaging Service Center (MMSC)
+
+A Multimedia Messaging Service Center (MMSC) is the network component responsible for handling Multimedia Messaging Service (MMS) messages. It receives, stores, processes, and forwards messages that may contain text, images, audio, or video. The MMSC works with mobile networks and messaging gateways to deliver multimedia messages to recipients, including when immediate delivery is not possible.
 
 
 ## Multimedia Messaging Service (MMS)
@@ -135,22 +159,29 @@ A digital code used to pay for services like airtime or data. Delivered via SMS,
 A digital payment card issued by a mobile operator for postpaid users. Charges are added to the monthly phone bill.
 
 
+## ICCID (Integrated Circuit Card Identifier)
+
+An ICCID (Integrated Circuit Card Identifier) is the unique serial number assigned to a physical SIM card or an eSIM profile. It is commonly 19 or 20 digits, although the defined length can vary. The ICCID identifies the SIM/UICC itself and is used for SIM inventory, activation, provisioning, and lifecycle management.
+
+The ICCID is different from the IMSI: the ICCID identifies the SIM card or profile, while the IMSI identifies the mobile subscription used by the network.
+
+
 ## SIM (Subscriber Identity Module)
 
-A SIM or SIM card is a small chip inside a phone that identifies a subscribter to the mobile network using the IMSI and authentication keys. It securely stores subscriber info and limited data like contacts or SMS, allowing you to make calls, send messages, and use mobile data safely.
+A SIM or SIM card is a small chip inside a phone that identifies a subscriber to the mobile network using the IMSI and authentication keys. It securely stores subscriber info and limited data like contacts or SMS, allowing you to make calls, send messages, and use mobile data safely.
 
 
 ## MS (Mobile Station) 
 
-A Mobile Station is the complete device a user uses to access a mobile network. It comprises of two components – a Mobile Phone and a SIM card.
+A Mobile Station is the complete device a user uses to access a mobile network. It comprises two components – a Mobile Phone and a SIM card.
 
 
 ## MSISDN (Mobile Station International Subscriber Directory Number)
 
-A unique phone number assigned to a mobile subscriber.  
+A unique phone number assigned to a mobile subscriber in international E.164 format.  
 **Example:** `+93-70-123-****`  
 - Country Code (CC): +93 → Afghanistan  
-- National Destination Code (NDC): 70 → Operator (e.g., Roshan)  
+- National Destination Code (NDC): 70 → Operator prefix (dialed domestically as `070`, e.g., Roshan)  
 - Subscriber Number: 123-****
 
 
@@ -163,7 +194,7 @@ Summary: Non-core services like internet, games, financial services, voicemail, 
 
 ## Short Code
 
-A short code is a 3-6 digit number used for SMS/MMS services by businesses and organizations. It is commonly used for marketing, authentication (OTP), alerts, and customer support.
+A short code is a 3–6 digit number used for SMS/MMS services by businesses and organizations. It is commonly used for marketing, authentication (OTP), alerts, and customer support.
 
 Short codes can be dedicated, shared, vanity, or random and are widely used for promotions, notifications, and emergency services.
 
@@ -173,12 +204,13 @@ Summary: A 3–6 digit number for SMS/MMS services, used for OTPs, alerts, marke
 ## On-Net
 
 Communication between users on the same network.
-**Example:** MTN user to MTN user call. Often cheaper or free.
+**Example:** ATOMA user to ATOMA user call. Often cheaper or free.
+
 
 ## Off-Net
 
 Communication between different networks.
-**Example:** Roshan user to MTN user call in Afghanistan. Usually incurs higher charges.
+**Example:** Roshan user to ATOMA user call in Afghanistan. Usually incurs higher charges.
 
 
 ## Number Normalization
@@ -299,11 +331,25 @@ Typical speeds can reach 100+ Mbps, with some versions offering even more. LTE p
 RAT is the technology used for wireless communication between a device and a network. It defines how data and voice are transmitted over the air. Common RATs include 2G, 3G, 4G, and 5G. Modern networks often support multiple RATs simultaneously (multi-RAT), allowing devices to switch or hand over between technologies based on coverage and network conditions.
 
 
+## SIP (Session Initiation Protocol)
+
+Session Initiation Protocol (SIP) is a signalling protocol used to establish, modify, and terminate real-time communication sessions, including voice and video calls. SIP handles session control—such as registration, call setup, routing, and termination—while the actual media is commonly carried using protocols such as RTP.
+
+SIP is widely used in VoIP systems and is a central signalling protocol in the IMS architecture, including VoLTE.
+
+
 ## VoIP (Voice over Internet Protocol)
 
 VoIP allows voice and multimedia communication over IP networks (like the internet) instead of traditional phone lines. It is cost-effective, flexible, and supports services like voice calls, video calls, and messaging on various devices.
 
-Examples: Skype, WhatsApp, etc.
+Examples: WhatsApp, Zoom, Microsoft Teams.
+
+
+## VoLTE (Voice over LTE)
+
+Voice over LTE (VoLTE) is a technology that carries voice calls over an operator's 4G LTE packet network using the IP Multimedia Subsystem (IMS). Unlike traditional circuit-switched voice, VoLTE uses IP connectivity and IMS-based call control, commonly using SIP signalling.
+
+VoLTE can provide faster call setup, high-definition voice (where supported), and simultaneous voice and LTE data services. Both the device and the operator network must support VoLTE for the service to work.
 
 
 ## HSPA+ (Evolved High-Speed Packet Access) 
@@ -313,15 +359,22 @@ HSPA+ is an enhanced 3G (3.5G/3.75G) mobile broadband technology that offers fas
 HSPA+ is backward compatible with older UMTS/3G networks and was widely used before LTE/4G became common.
 
 
+## MSI (Mobile Subscriber Identity)
+
+Mobile Subscriber Identity (MSI) is a general term for an identifier used to distinguish a mobile subscriber within a mobile network. In GSM and related 3GPP systems, the standardized permanent subscriber identity is the IMSI (International Mobile Subscriber Identity), which is stored on the SIM/USIM and includes the Mobile Country Code (MCC), Mobile Network Code (MNC), and Mobile Subscriber Identification Number (MSIN).
+
+The abbreviation MSI is not used consistently across all specifications and vendors. When referring to a specific GSM/UMTS subscriber identity, IMSI is the precise standardized term.
+
+
 ## IMSI (International Mobile Subscriber Identity)
 
 IMSI is a unique number stored on your SIM card that mobile networks use to identify and authenticate you.
 
-**Example IMSI:** `412800734*****`  
+**Example IMSI:** `412807412*****`  
 
 - MCC (Mobile Country Code): 412 (Afghanistan)  
 - MNC (Mobile Network Code): 80 (Salaam Telecom)  
-- MSIN (Mobile Subscriber Identification Number): 0734***** (Subscriber ID)
+- MSIN (Mobile Subscriber Identification Number): 7412***** (Subscriber ID)
 
 
 ## Country Code vs Mobile Country Code
@@ -353,7 +406,7 @@ A unique number assigned to each mobile subscriber by their mobile network opera
 
 Example MSINs:
 
-- 07341**** → a subscriber on Salaam Telecom
+- 74121**** → a subscriber on Salaam Telecom
 - 98765**** → a subscriber on Airtel India
 - 123456**** → a subscriber on Verizon USA
 
@@ -370,7 +423,7 @@ Centralized location for monitoring and managing network operations.
 
 ## Base Station
 
-A base station is a fixed communication location that enables wireless communication between a network and mobile devices. It sends and receives radio signals to/from mobile phones or other wireless devices. It consists of Antennas, transceivers, power supplies, and baseband units.
+A base station is a fixed communication location that enables wireless communication between a network and mobile devices. It sends and receives radio signals to/from mobile phones or other wireless devices. It consists of antennas, transceivers, power supplies, and baseband units.
 
 Examples: Cell towers in mobile phone networks (e.g., 4G, 5G).
 
@@ -381,24 +434,32 @@ Billing Pulse refers to a fixed time unit (e.g., 60 seconds) used to calculate c
 
 Example: For a 60-second pulse rate, a 61-second call would be billed as 2 pulses.
 
-Most common billing pulses durations are 1 second, 30 seconds and 60 seconds.
+Most common billing pulse durations are 1 second, 30 seconds, and 60 seconds.
+
+
+## MEI (Mobile Equipment Identity)
+
+Mobile Equipment Identity (MEI) is the identity information used by a mobile network to identify the user equipment (such as a mobile phone or modem). In 3GPP network signalling, the MEI field carries either the device's IMEI (International Mobile Equipment Identity) or IMEISV (IMEI Software Version).
+
+MEI identifies the equipment, not the subscriber or SIM. It is therefore different from IMSI, which identifies the mobile subscription.
+
 
 ## IMEI (International Mobile Equipment Identity) 
 
 IMEI is a unique 15-digit number that identifies a mobile device. It is used by networks for device authentication and security. It can also help track, block, or blacklist lost or stolen phones.
 
-IMEI numbers are stored in a database called the EIR (Equipment Identity Register)
+IMEI numbers are stored in a database called the EIR (Equipment Identity Register).
 
 
 ## EIR (Equipment Identity Register)
 
-EIR is a database in mobile networks that stores lists of mobile device IMEIs, it helps MNOs identify and control devices by classifying them into three lists:
+EIR is a database in mobile networks that stores lists of mobile device IMEIs. It helps MNOs identify and control devices by classifying them into three lists:
 
 - White List: Allowed devices
 - Black List: Blocked (e.g., stolen) devices
 - Grey List: Suspicious devices (monitored but allowed)
 
-EIR’s job is to check (using the IMEI number) that every phone call or SMS sent is from a mobile phone authorized to use a mobile network.
+EIR checks the device's IMEI during network registration (attach/location update) and, depending on operator policy, during call setup to ensure the handset is authorized to use the network.
 
 EIR helps prevent the use of stolen, faulty, or unauthorized devices on the network.
 
@@ -408,6 +469,20 @@ EIR helps prevent the use of stolen, faulty, or unauthorized devices on the netw
 Mobile number portability enables mobile phone users to retain a mobile telephone number when changing the mobile network operator.
 
 
+## CAMEL Service Levels (Phases)
+
+CAMEL (Customized Applications for Mobile networks Enhanced Logic) is a 3GPP framework that allows an operator's home network to control and provide services to subscribers even when they are roaming on another network. CAMEL uses standardized signalling (CAP) between network elements, including the gsmSSF in the serving network and the gsmSCF service-control function.
+
+CAMEL capabilities were introduced and extended through successive phases:
+
+- **Phase 1:** Introduced basic mobile-originated and mobile-terminated call control and monitoring.
+- **Phase 2:** Added USSD support, announcements, in-band user interaction, and real-time charging control (such as call duration limits and Advice of Charge).
+- **Phase 3:** Added service control for GPRS/packet data sessions, mobile-originated SMS, and enhanced mobility management.
+- **Phase 4:** Extended the framework with mobile-terminated SMS control, advanced call-party handling, and IMS (IP Multimedia Subsystem) interworking.
+
+The exact services available depend on the phase supported by the home and visited networks and on the operator's implementation. A network supporting a later phase is designed to maintain interworking with applicable earlier-phase capabilities.
+
+
 ## IN (Intelligent Network)
 
 A telecom architecture enabling advanced value-added services like call forwarding, toll-free numbers, voicemail, and IVR. It supports dynamic call routing, prepaid billing, and service customization by separating service logic from core infrastructure, simplifying updates and new service deployment.
@@ -415,9 +490,17 @@ A telecom architecture enabling advanced value-added services like call forwardi
 Summary: Telecom architecture enabling services like call forwarding, toll-free numbers, and IVR.
 
 
+## PDP (Packet Data Protocol) Context
+
+A Packet Data Protocol (PDP) context is the logical data session established between a mobile device and a packet data network in 2G/3G packet-switched systems. It contains session information such as the subscriber identity, assigned IP address, access point name (APN), quality-of-service parameters, and packet-routing information.
+
+The PDP context allows the network to maintain the subscriber's packet-data connection while data is exchanged. In LTE, the corresponding concept is an EPS bearer rather than a PDP context.
+
+
 ## SGSN (Serving GPRS Support Node)
 
 Manages delivery of data packets to/from mobile devices. Tracks location and manages mobility.
+
 
 ## GGSN (Gateway GPRS Support Node)
 
@@ -441,6 +524,13 @@ Connects users to external networks. Manages IPs, QoS, billing. Evolves into UPF
 - **4G:**  
   - SGW ≈ SGSN  
   - PGW ≈ GGSN
+
+
+## PSTN (Public Switched Telephone Network)
+
+The Public Switched Telephone Network (PSTN) is the traditional circuit-switched telephone network used to provide fixed-line voice communication. It consists of telephone exchanges, transmission links, and access networks that establish voice paths between callers.
+
+Mobile operators connect their networks to the PSTN through switching and gateway systems so mobile subscribers can call fixed-line numbers and receive calls from them.
 
 
 ## IGW (International Gateway)
@@ -468,9 +558,14 @@ PBX is a private telephone network used by businesses for internal and external 
 Summary: Private telephone network within organizations. Can be landline-based, VoIP, or cloud-hosted.
 
 
+## Base Station Controller (BSC)
+
+A Base Station Controller (BSC) is a key component of the 2G GSM radio access network. It controls one or more Base Transceiver Stations (BTSs) within a geographic area and manages radio resources, channel allocation, and handovers between cells under its control. The BSC also provides the connection between the BTSs and the mobile switching/core network.
+
+
 ## BTS (Base Transceiver Station)
 
-BTS is a key component in 2g mobile telecom networks, responsible for handling wireless communication between mobile devices and the network. 
+BTS is a key component in 2G mobile telecom networks, responsible for handling wireless communication between mobile devices and the network. 
 
 It transmits and receives signals within a specific area (cell) and manages multiple calls or data sessions. BTS connects mobile devices to the broader telecom infrastructure, enabling communication.
 
@@ -582,7 +677,7 @@ Key Points:
 
 ## OCS (Online Charging System)
 
-OCS is a real-time billing system used by telecom operators to charge customers instantly as they use services like Voice calls, Mobile data, SMS, Roaming and Value-added services.
+OCS is a real-time billing system used by telecom operators to charge customers instantly as they use services like voice calls, mobile data, SMS, roaming, and value-added services.
 
 Summary: Real-time billing system for charging services as they are used.
 
@@ -607,11 +702,25 @@ CRM helps operators manage customer interactions, track data, and improve servic
 Summary: Tracks customer interactions, billing, and support. Improves retention and satisfaction.
 
 
+## Service Data Point (SDP)
+
+A Service Data Point (SDP) is a platform or database that stores and provides subscriber, service, and account information to telecommunications service-control systems. It may hold data such as service eligibility, balances, account status, and service-specific attributes, depending on the operator's architecture.
+
+In intelligent-network and value-added-service environments, service logic queries the SDP to obtain the information needed to make service decisions. The precise functions assigned to an SDP vary by vendor and network design.
+
+
 ## HLR (Home Location Register)
 
 HLR is a central database that stores subscriber info like profiles, subscriptions, and location data. It manages service access, tracks location for call routing, and supports services like call forwarding and voicemail. The HLR also handles authentication and call authorization.
 
 Summary: Central database for subscriber info, location, and service access.
+
+
+## IMS (IP Multimedia Subsystem)
+
+The IP Multimedia Subsystem (IMS) is a standardized, IP-based architecture used by telecommunications operators to deliver multimedia services such as voice, video, and messaging over packet networks. It uses SIP (Session Initiation Protocol) for session control and includes functions such as the P-CSCF, I-CSCF, S-CSCF, and subscriber data functions.
+
+IMS supports services across different access technologies and is a key architectural foundation for services such as Voice over LTE (VoLTE). The HSS provides subscriber and service data used by IMS.
 
 
 ## HSS (Home Subscriber Server)
@@ -640,12 +749,12 @@ E1 is a European telecommunications standard that uses a dedicated physical/virt
 
 ## T1
 
-T1 is a North American telecommunications standard that uses a dedicated physical/virtual connection to link phone systems and data networks. It provides a total data rate of 1.544 Mbps and is mainly used in the U.S. and Japan.
+T1 is a North American telecommunications standard that uses a dedicated physical or virtual TDM connection to link phone systems and data networks. It provides a total data rate of 1.544 Mbps and was primarily used in the U.S. and Canada (with a similar 1.544 Mbps variant, J1, used in Japan) before being largely replaced by IP and fiber transport.
 
 
 ## CPaaS (Communications Platform as a Service)
 
-CPaas refers to cloud-based platforms that use APIs to let businesses integrate real-time communication features like voice, SMS, and video into their own applications. Popular CPaaS Providers include Twilio, Vonage (Nexmo), Sinch, and etc.
+CPaaS refers to cloud-based platforms that use APIs to let businesses integrate real-time communication features like voice, SMS, and video into their own applications. Popular CPaaS providers include Twilio, Vonage (Nexmo), and Sinch.
 
 
 ## Enterprise Business Unit (EBU)
@@ -670,7 +779,7 @@ A trunk group is a set of trunks bundled together to handle large volumes of cal
 
 ## SDR (Special Drawing Rights)
 
-SDR is used as a standard international value unit for setting spectrum fees, license charges, and regulatory penalties. SDR is created by the International Monetary Fund (IMF). SDR is not a currency and its value is derived from a basket of five major currencies such as the US dollar, Euro, Chinese renminbi, Japanese yen, and British pound sterling. The value of 1 SDR equals 1.42 USD at the time or writing this article.
+SDR is an international reserve asset created by the International Monetary Fund (IMF) and used in telecom as a standard unit for setting international roaming settlement rates, spectrum fees, license charges, and regulatory penalties. SDR is not a currency; its value is calculated daily from a basket of five major currencies: the US dollar, Euro, Chinese renminbi, Japanese yen, and British pound sterling (typically valued around 1.30–1.40 USD per SDR).
 
 
 ## SIM boxing
@@ -715,6 +824,4 @@ A Very Small Aperture Terminal (VSAT) is a two-way satellite ground station with
 used for data, voice, and video communication. It connects remote, isolated locations to a central hub via geostationary satellites, 
 bypassing the need for traditional terrestrial infrastructure like cables or fiber. Widely used for ATMs, maritime, mining, and 
 rural internet, VSAT enables reliable, rapid-deployment communication in areas where ground networks are unavailable or unreliable.
-
-
 
