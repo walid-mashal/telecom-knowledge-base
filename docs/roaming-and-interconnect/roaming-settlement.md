@@ -19,4 +19,5 @@ The exact release, validation rules, supported services and bilateral process mu
 6. Retain audit trails and correction evidence.
 
 ## References
-- [GSMA](https://www.gsma.com/solutions-and-impact/technologies/roaming/)
+
+- [GSMA – Roaming](https://www.gsma.com/solutions-and-impact/technologies/networks/ip_services/roaming/)
