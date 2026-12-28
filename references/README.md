@@ -11,7 +11,6 @@ This index prioritizes standards bodies and industry organizations. Verify the c
 
 ## GSMA
 - [GSMA](https://www.gsma.com/) — mobile-industry guidance and specifications.
-- [GSMA Roaming](https://www.gsma.com/solutions-and-impact/technologies/roaming/) — roaming ecosystem and industry resources.
 - [GSMA eSIM specifications](https://www.gsma.com/solutions-and-impact/technologies/esim/) — remote SIM provisioning.
 - [GSMA SGP.22 v2.7](https://www.gsma.com/solutions-and-impact/technologies/esim/gsma_resources/sgp-22-v2-7/) — version-specific consumer remote SIM provisioning specification.
 
