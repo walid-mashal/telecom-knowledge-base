@@ -12,6 +12,7 @@ Please ⭐ the repository if it is useful. Corrections and carefully sourced con
 
 1. [Telecom Fundamentals](#1-telecom-fundamentals) — [Detailed guide](docs/fundamentals/README.md)
 2. [Radio Access Network](#2-radio-access-network) — [Detailed guide](docs/radio-access-network/README.md)
+
 3. [Core Network](#3-core-network) — [Detailed guide](docs/core-network/README.md)
 4. [Voice and Messaging](#4-voice-and-messaging) — [Detailed guide](docs/voice-and-messaging/README.md)
 5. [Billing and Charging](#5-billing-and-charging) — [Detailed guide](docs/billing-and-charging/README.md)
@@ -44,7 +45,7 @@ Please ⭐ the repository if it is useful. Corrections and carefully sourced con
 
 ### MNO (Mobile Network Operator)
 
-A Mobile Network Operator (MNO) is a company that provides wireless communication services to users. It owns or controls the infrastructure (e.g., cell towers) and offers services like voice calls, SMS, and mobile internet.  
+A Mobile Network Operator (MNO) is a company that provides wireless communication services to users. It owns or controls the infrastructure (e.g., cell towers) and offers services like voice calls, SMS, and mobile internet.  
 
 Operator brands, ownership and licences can change over time. If adding country-specific examples, verify the current operator name and status against the national regulator or the operator's official website, and include a date for the check.
 
@@ -83,10 +84,10 @@ In GSM terminology, the Mobile Station (MS) consists of the Mobile Equipment (ME
 
 ### MSISDN (Mobile Station International Subscriber Directory Number)
 
-A unique phone number assigned to a mobile subscriber in international E.164 format.  
+A unique phone number assigned to a mobile subscriber in international E.164 format.  
 **Illustrative format:** `+93 [national significant number]`  
 - Country Code (CC): `+93` → Afghanistan  
-- The remaining digits follow Afghanistan's current national numbering plan.  
+- The remaining digits follow Afghanistan's current national numbering plan.  
 - Do not assume a mobile prefix identifies the current serving operator: number portability and numbering-plan changes can affect routing and assignment.
 
 
@@ -213,23 +214,25 @@ access network.
 
 GPRS, also called 2.5G, is a mobile data standard built on 2G networks. It enabled packet-based data transfers at speeds around 56 to 114 Kbps. GPRS is a packet-switched enhancement to GSM (2G). UMTS/3G networks use their own packet-core architecture, although interworking and shared services are possible. GPRS enabled early mobile data services such as:
 
-- MMS (picture messaging)  
-- Web browsing  
-- Email  
+- MMS (picture messaging)  
+- Web browsing  
+- Email  
 - Basic apps (e.g., weather, news)
 
+![GPRS (2.5G)](diagrams/gsm-gprs-architecture.svg)
 
 ### 3G Networks / UMTS (Universal Mobile Telecommunications System)
 
 UMTS, known as 3G, brought faster internet and improved voice quality. It enabled:
 
-- Better web browsing  
-- Video calling  
-- Music/video streaming  
-- Support for more advanced mobile apps (e.g., Facebook, YouTube)  
+- Better web browsing  
+- Video calling  
+- Music/video streaming  
+- Support for more advanced mobile apps (e.g., Facebook, YouTube)  
 
 Speeds were typically up to 384 Kbps, and up to 42 Mbps with later upgrades (like HSPA+).
 
+![UMTS (3G)](diagrams/umts-architecture.svg)
 
 ### 4G Networks / LTE (Long-Term Evolution)
 
@@ -237,13 +240,14 @@ LTE is the 3GPP radio-access technology used in 4G mobile broadband deployments.
 
 LTE supports:
 
-- HD video streaming  
-- Online gaming  
-- Smooth app usage  
-- VoIP (e.g., WhatsApp, FaceTime)  
+- HD video streaming  
+- Online gaming  
+- Smooth app usage  
+- VoIP (e.g., WhatsApp, FaceTime)  
 
 Typical speeds can reach 100+ Mbps, with some versions offering even more. LTE powers modern smartphone use including Netflix, cloud apps, social media, and more.
 
+![LTE EPC (4G)](diagrams/lte-epc-architecture.svg)
 
 ### 5G Networks
 
@@ -251,9 +255,9 @@ Typical speeds can reach 100+ Mbps, with some versions offering even more. LTE p
 
 5G benefits applications that require high reliability and speed, such as:
 
-- Self-driving cars  
-- Advanced cloud gaming  
-- Live-streaming media  
+- Self-driving cars  
+- Advanced cloud gaming  
+- Live-streaming media  
 - Smart cities and IoT
 
 
@@ -412,11 +416,12 @@ Connects LTE subscribers to external packet data networks and supports functions
 ### 3G vs 4G Core Comparison
 
 - **3G:**  
-  - SGSN ≈ Mobility, routing  
-  - GGSN ≈ Internet gateway  
+  - SGSN ≈ Mobility, routing  
+  - GGSN ≈ Internet gateway  
 - **4G:**  
-  - SGW ≈ SGSN  
-  - PGW ≈ GGSN
+  - SGW ≈ SGSN  
+
+  - PGW ≈ GGSN
 
 
 ### VLR (Visitor Location Register)
@@ -478,6 +483,7 @@ The HSS is a subscriber database used in LTE/EPC and IMS architectures. It store
 - 5G Core introduces UDM and AUSF functions; HSS is not simply the 5G subscriber database.
 - Exact deployment and interworking arrangements vary by operator and migration architecture.
 
+![5G Core](diagrams/5g-core-architecture.svg)
 
 [More core network concepts and diagrams](docs/core-network/README.md)
 
@@ -501,6 +507,7 @@ Short Message Peer-to-Peer (SMPP) is a protocol used to exchange SMS messages an
 
 SMPP is an application-to-network messaging interface; it is not the same thing as SMS itself or the SMSC that stores and forwards messages.
 
+![SMS and SMPP](diagrams/sms-smpp-flow.svg)
 
 ### Short Message Service Center (SMSC)
 
@@ -550,6 +557,7 @@ Session Initiation Protocol (SIP) is a signalling protocol used to establish, mo
 
 SIP is widely used in VoIP systems and is a central signalling protocol in the IMS architecture, including VoLTE.
 
+![VoIP SIP Call Flow](diagrams/voip-sip-call-flow.svg)
 
 ### VoIP (Voice over Internet Protocol)
 
@@ -564,6 +572,7 @@ Voice over LTE (VoLTE) is a technology that carries voice calls over an operator
 
 VoLTE can provide faster call setup, high-definition voice (where supported), and simultaneous voice and LTE data services. Both the device and the operator network must support VoLTE for the service to work.
 
+![IMS and VoLTE](diagrams/ims-volte-architecture.svg)
 
 ### IVR (Interactive Voice Response)
 
@@ -681,6 +690,7 @@ OCS is a real-time billing system used by telecom operators to charge customers 
 
 Summary: Real-time billing system for charging services as they are used.
 
+![Online Charging System (OCS)](diagrams/ocs-charging-flow.svg)
 
 ### Reconciliation Types
 
@@ -743,6 +753,7 @@ MSRN is a temporary telephone number assigned to a mobile station which roams in
 TAP files are standardized data files used between mobile operators for international roaming billing.
 When you use your phone abroad, your visited network records your usage (calls, SMS, data). This data is packaged into a TAP file and sent to your home network for billing and settlement.
 
+![Roaming TAP Flow](diagrams/roaming-tap-flow.svg)
 
 ### RAP (Returned Account Procedure) Files
 
@@ -818,6 +829,7 @@ CRM helps operators manage customer interactions, track data, and improve servic
 
 Summary: Tracks customer interactions, billing, and support. Improves retention and satisfaction.
 
+![OSS/BSS Overview](diagrams/oss-bss-overview.svg)
 
 [More business and network operations concepts and diagrams](docs/business-and-operations/README.md)
 
