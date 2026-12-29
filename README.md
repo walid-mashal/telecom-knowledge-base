@@ -4,7 +4,7 @@
 
 This repository is designed as a readable reference for telecom newcomers, engineers, operations teams, billing/roaming professionals and anyone learning how mobile and fixed communication systems fit together.
 
-**The complete glossary is readable on this page.** The `docs/` directory adds deeper explanations, comparisons and workflows; `diagrams/` contains editable Mermaid source diagrams.
+**The complete glossary is readable on this page.** The `docs/` directory adds deeper explanations, comparisons and workflows; `diagrams/` contains editable source diagrams.
 
 Please ⭐ the repository if it is useful. Corrections and carefully sourced contributions are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -29,7 +29,7 @@ Please ⭐ the repository if it is useful. Corrections and carefully sourced con
 
 2. Follow a category's **Detailed guide** link for expanded architecture, workflows and additional concepts.
 
-3. Open [the diagrams index](diagrams/README.md) for editable Mermaid diagrams.
+3. Open [the diagrams index](diagrams/README.md) for editable diagrams.
 
 4. Treat vendor-specific labels and implementation details as deployment-dependent unless a standard explicitly defines them.
 

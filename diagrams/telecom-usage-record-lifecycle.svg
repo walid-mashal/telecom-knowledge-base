@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="300" viewBox="0 0 1500 300" role="img" aria-labelledby="title desc">
+  <title id="title">Telecom usage record lifecycle</title>
+  <desc id="desc">A left-to-right flow from Network / Service Element through Raw usage record, Mediation, Validation / enrichment, Rating / charging, Billing / account posting, and Revenue assurance and reconciliation.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <style>
+      .node { stroke-width: 1.8; rx: 13; ry: 13; }
+      .label { font-family: Inter, "Segoe UI", Arial, sans-serif; font-size: 17px; font-weight: 600; fill: #243247; text-anchor: middle; }
+      .arrow { fill: none; stroke: #64748b; stroke-width: 2.4; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1500" height="300" fill="#ffffff"/>
+  <g class="arrow">
+    <path d="M190 150 H218"/>
+    <path d="M400 150 H428"/>
+    <path d="M610 150 H638"/>
+    <path d="M820 150 H848"/>
+    <path d="M1030 150 H1058"/>
+    <path d="M1240 150 H1268"/>
+  </g>
+  <g>
+    <rect class="node" x="20" y="105" width="170" height="90" fill="#e8f1fb" stroke="#8fb4dc"/>
+    <text class="label" x="105" y="143"><tspan x="105">Network /</tspan><tspan x="105" dy="23">Service Element</tspan></text>
+
+    <rect class="node" x="230" y="105" width="170" height="90" fill="#edf4fa" stroke="#a7bfd5"/>
+    <text class="label" x="315" y="143"><tspan x="315">Raw usage</tspan><tspan x="315" dy="23">record</tspan></text>
+
+    <rect class="node" x="440" y="105" width="170" height="90" fill="#eaf5f1" stroke="#91c4ae"/>
+    <text class="label" x="525" y="158">Mediation</text>
+
+    <rect class="node" x="650" y="105" width="170" height="90" fill="#f1f4e9" stroke="#b5c58c"/>
+    <text class="label" x="735" y="143"><tspan x="735">Validation /</tspan><tspan x="735" dy="23">enrichment</tspan></text>
+
+    <rect class="node" x="860" y="105" width="170" height="90" fill="#fff4e5" stroke="#e3bd83"/>
+    <text class="label" x="945" y="143"><tspan x="945">Rating /</tspan><tspan x="945" dy="23">charging</tspan></text>
+
+    <rect class="node" x="1070" y="105" width="170" height="90" fill="#f8eee9" stroke="#d9ad98"/>
+    <text class="label" x="1155" y="143"><tspan x="1155">Billing /</tspan><tspan x="1155" dy="23">account posting</tspan></text>
+
+    <rect class="node" x="1280" y="105" width="200" height="90" fill="#f0edf8" stroke="#b5a6d5"/>
+    <text class="label" x="1380" y="132"><tspan x="1380">Revenue assurance</tspan><tspan x="1380" dy="23">and</tspan><tspan x="1380" dy="23">reconciliation</tspan></text>
+  </g>
+</svg>

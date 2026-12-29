@@ -8,7 +8,7 @@
 ## Topics in this category
 
 - [2G Networks](../../README.md#2g-networks)
-- [2.5G Networks / GPRS (General Packet Radio Service)](../../README.md#2-5g-networks-gprs-general-packet-radio-service)
+- [2.5G Networks / GPRS (General Packet Radio Service)](../../README.md#25g-networks--gprs-general-packet-radio-service)
 - [3G Networks / UMTS (Universal Mobile Telecommunications System)](../../README.md#3g-networks-umts-universal-mobile-telecommunications-system)
 - [4G Networks / LTE (Long-Term Evolution)](../../README.md#4g-networks-lte-long-term-evolution)
 - [5G Networks](../../README.md#5g-networks)

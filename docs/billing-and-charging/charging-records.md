@@ -3,15 +3,9 @@
 [Back to Billing and Charging](README.md) · [Root glossary](../../README.md)
 
 ## Record lifecycle
-```mermaid
-flowchart LR
-  NE[Network / Service Element] --> RAW[Raw usage record]
-  RAW --> MED[Mediation]
-  MED --> VALID[Validation / enrichment]
-  VALID --> RATE[Rating / charging]
-  RATE --> BILL[Billing / account posting]
-  BILL --> RA[Revenue assurance and reconciliation]
-```
+
+![Telecom usage record lifecycle](../../diagrams/telecom-usage-record-lifecycle.svg)
+
 This is a conceptual model. Some systems perform online charging in parallel, and some operators use separate mediation, rating and billing platforms.
 
 | Term | Common use | Important caution |

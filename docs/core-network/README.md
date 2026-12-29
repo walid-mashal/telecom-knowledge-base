@@ -37,7 +37,7 @@ IMSI is a unique number stored on your SIM card that mobile networks use to iden
 
 - MCC (Mobile Country Code): 412 (Afghanistan)  
 - MNC (Mobile Network Code): 80 (Salaam Telecom)  
-- MSIN (Mobile Subscriber Identification Number): 7412***** (Subscriber ID)
+- MSIN (Mobile Subscriber Identification Number): 7412***** (Example Subscriber ID, not real)
 
 
 ### EIR (Equipment Identity Register)
