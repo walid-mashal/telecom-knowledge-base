@@ -19,19 +19,19 @@ Please ⭐ the repository if it is useful. Corrections and carefully sourced con
 6. [Roaming and Interconnect](#6-roaming-and-interconnect) — [Detailed guide](docs/roaming-and-interconnect/README.md)
 7. [Value-Added Services](#7-value-added-services) — [Detailed guide](docs/value-added-services/README.md)
 8. [Business and Network Operations](#8-business-and-network-operations) — [Detailed guide](docs/business-and-operations/README.md)
-- [Architecture diagrams](diagrams/README.md)
-- [Standards and references](references/README.md)
-- [Contribution guidelines](CONTRIBUTING.md)
+9. [Architecture diagrams](diagrams/README.md)
+10. [Standards and references](references/README.md)
+11. [Contribution guidelines](CONTRIBUTING.md)
 
 ## How to use this knowledge base
 
-- Read the definitions below directly on the repository homepage.
+1. Read the definitions below directly on the repository homepage.
 
-- Follow a category's **Detailed guide** link for expanded architecture, workflows and additional concepts.
+2. Follow a category's **Detailed guide** link for expanded architecture, workflows and additional concepts.
 
-- Open [the diagrams index](diagrams/README.md) for editable Mermaid diagrams.
+3. Open [the diagrams index](diagrams/README.md) for editable Mermaid diagrams.
 
-- Treat vendor-specific labels and implementation details as deployment-dependent unless a standard explicitly defines them.
+4. Treat vendor-specific labels and implementation details as deployment-dependent unless a standard explicitly defines them.
 
 
 ---
