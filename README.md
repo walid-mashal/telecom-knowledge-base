@@ -22,7 +22,6 @@ Please ⭐ the repository if it is useful. Corrections and carefully sourced con
 - [Architecture diagrams](diagrams/README.md)
 - [Standards and references](references/README.md)
 - [Contribution guidelines](CONTRIBUTING.md)
-- [Changelog](CHANGELOG.md)
 
 ## How to use this knowledge base
 
