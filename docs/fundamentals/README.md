@@ -82,7 +82,7 @@ In GSM terminology, the Mobile Station (MS) consists of the Mobile Equipment (ME
 A unique phone number assigned to a mobile subscriber in international E.164 format.  
 **Example:** `+93-70-123-****`  
 - Country Code (CC): +93 → Afghanistan  
-- National Destination Code (NDC): 70 → Operator prefix (dialed domestically as `070`, e.g., Roshan)  
+- National Destination Code (NDC): 70 → Operator prefix (dialed domestically as `070`)  
 - Subscriber Number: 123-****
 
 
@@ -139,7 +139,7 @@ A two or three-digit code that uniquely identifies a mobile network operator wit
 
 Example MNCs:
 
-- 80 → Salaam Telecom (Afghanistan)
+- 80 → Afghan Telecom (Afghanistan)
 - 01 → AT&T (USA)
 - 10 → Airtel (India)
 - 01 → T-Mobile (Germany)
@@ -153,9 +153,9 @@ A unique number assigned to each mobile subscriber by their mobile network opera
 
 Example MSINs:
 
-- 74121**** → a subscriber on Salaam Telecom
-- 98765**** → a subscriber on Airtel India
-- 123456**** → a subscriber on Verizon USA
+- 74121****
+- 98765****
+- 123456****
 
 
 ### MEI (Mobile Equipment Identity)

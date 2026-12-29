@@ -4,7 +4,7 @@
 
 This repository is designed as a readable reference for telecom newcomers, engineers, operations teams, billing/roaming professionals and anyone learning how mobile and fixed communication systems fit together.
 
-**The complete glossary is readable on this page.** The `docs/` directory adds deeper explanations, comparisons and workflows; `diagrams/` contains editable source diagrams.
+**The complete glossary is readable on this page.** The `docs/` directory adds deeper explanations, comparisons and workflows; `diagrams/` contains SVG diagrams.
 
 Please ⭐ the repository if it is useful. Corrections and carefully sourced contributions are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
