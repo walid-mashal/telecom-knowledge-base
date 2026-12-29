@@ -135,14 +135,15 @@ The Mobile Country Code (MCC) is used internally by mobile networks to identify 
 
 ### MNC (Mobile Network Code)
 
-A two or three-digit code that uniquely identifies a mobile network operator within a specific country. It is used in combination with MCC to distinguish between different carriers operating in the same country.
+A two- or three-digit code that uniquely identifies a mobile network operator within a specific country. It is used in combination with an MCC (Mobile Country Code) to form the PLMN ID and distinguish between carriers in the same country.
 
 Example MNCs:
 
-- 80 → Afghan Telecom (Afghanistan)
-- 01 → AT&T (USA)
-- 10 → Airtel (India)
-- 01 → T-Mobile (Germany)
+- **80** → Afghan Telecom (Afghanistan, MCC 412)
+- **410** → AT&T (USA, MCC 310)
+- **10** → Airtel (India – Delhi & NCR, MCC 404)
+- **01** → Telekom / T-Mobile (Germany, MCC 262)
+
 
 Note: The same MNC can exist in different countries but with different MCCs.
 
@@ -151,7 +152,7 @@ Note: The same MNC can exist in different countries but with different MCCs.
 
 A unique number assigned to each mobile subscriber by their mobile network operator. It identifies the individual user within that operator’s network. The format and length may vary between operators but typically consists of 9–10 digits.
 
-Example MSINs:
+**Illustrative synthetic MSIN examples (not real subscriber identifiers):**
 
 - 74121****
 - 98765****

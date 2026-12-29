@@ -127,7 +127,7 @@ eNodeB (Evolved Node B) is the 4G LTE equivalent of Node B (3G) and BTS (2G). eN
 
 ### gNodeB
 
-gNodeB (Next Generation Node B) is the 5G equivalent of eNodeB (4G). It manages radio communication between user devices and the 5G Core Network, supporting both high-speed data and ultra-low latency connections.
+A gNodeB (Next Generation Node B) is a 5G NR base station that provides radio access to user equipment. In Standalone (SA) deployments, it connects to the 5G Core. In Non-Standalone (NSA) deployments, it works with an LTE eNodeB and the EPC under the applicable dual-connectivity architecture.
 
 
 ### RNC (Radio Network Controller)
