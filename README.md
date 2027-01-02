@@ -44,9 +44,7 @@ Please ⭐ the repository if it is useful. Corrections and carefully sourced con
 
 ### MNO (Mobile Network Operator)
 
-A Mobile Network Operator (MNO) is a company that provides wireless communication services to users. It owns or controls the infrastructure (e.g., cell towers) and offers services like voice calls, SMS, and mobile internet.  
-
-Operator brands, ownership and licences can change over time. If adding country-specific examples, verify the current operator name and status against the national regulator or the operator's official website, and include a date for the check.
+A Mobile Network Operator (MNO) is a company that provides wireless communication services to users. It owns or controls the infrastructure (e.g., cell towers) and offers services like voice calls, SMS, and mobile internet.  
 
 
 ### Voucher Card (VC)
@@ -83,10 +81,10 @@ In GSM terminology, the Mobile Station (MS) consists of the Mobile Equipment (ME
 
 ### MSISDN (Mobile Station International Subscriber Directory Number)
 
-A unique phone number assigned to a mobile subscriber in international E.164 format.  
+A unique phone number assigned to a mobile subscriber in international E.164 format.  
 **Illustrative format:** `+93 [national significant number]`  
 - Country Code (CC): `+93` → Afghanistan  
-- The remaining digits follow Afghanistan's current national numbering plan.  
+- The remaining digits follow Afghanistan's current national numbering plan.  
 - Do not assume a mobile prefix identifies the current serving operator: number portability and numbering-plan changes can affect routing and assignment.
 
 
@@ -139,14 +137,14 @@ The Mobile Country Code (MCC) is used internally by mobile networks to identify 
 
 A two or three-digit code that uniquely identifies a mobile network operator within a specific country. It is used in combination with MCC to distinguish between different carriers operating in the same country.
 
-An MNC must always be interpreted together with its MCC. The same numeric MNC value can be assigned in multiple countries, so an MNC by itself is not globally unique. Operator assignments can change; consult the current national numbering authority or authoritative allocation data before publishing country/operator examples.
+An MNC must always be interpreted together with its MCC. The same numeric MNC value can be assigned in multiple countries, so an MNC by itself is not globally unique.
 
 
 ### MSIN (Mobile Subscriber Identification Number)
 
 A unique number assigned to each mobile subscriber by their mobile network operator. It identifies the individual user within that operator’s network. The format and length may vary between operators but typically consists of 9–10 digits.
 
-MSIN length and allocation are defined within the applicable IMSI numbering plan. Use synthetic, clearly labelled examples in documentation; never publish real subscriber identifiers.
+MSIN length and allocation are defined within the applicable IMSI numbering plan. 
 
 
 ### MEI (Mobile Equipment Identity)
@@ -183,7 +181,7 @@ The Consumer Business Unit (CBU) is the division of a telecom company that focus
 
 ### SDR (Special Drawing Rights)
 
-Special Drawing Rights (SDRs) are an international reserve asset created by the International Monetary Fund (IMF), not a currency. Some telecom regulations, licences or commercial agreements may express fees or settlement amounts in SDRs; this is jurisdiction- and contract-dependent, not a universal telecom billing practice. The SDR valuation is based on a basket of five currencies and its exchange value changes over time. Avoid hard-coding a USD conversion.
+Special Drawing Rights (SDRs) are an international reserve asset created by the International Monetary Fund (IMF), not a currency. Some telecom regulations, licences or commercial agreements may express fees or settlement amounts in SDRs; this is jurisdiction- and contract-dependent, not a universal telecom billing practice. The SDR valuation is based on a basket of five currencies and its exchange value changes over time.
 
 
 ### Mobile Terminal (MT)
@@ -213,9 +211,9 @@ access network.
 
 GPRS, also called 2.5G, is a mobile data standard built on 2G networks. It enabled packet-based data transfers at speeds around 56 to 114 Kbps. GPRS is a packet-switched enhancement to GSM (2G). UMTS/3G networks use their own packet-core architecture, although interworking and shared services are possible. GPRS enabled early mobile data services such as:
 
-- MMS (picture messaging)  
-- Web browsing  
-- Email  
+- MMS (picture messaging)  
+- Web browsing  
+- Email  
 - Basic apps (e.g., weather, news)
 
 ![GPRS (2.5G)](diagrams/gsm-gprs-architecture.svg)
@@ -224,10 +222,10 @@ GPRS, also called 2.5G, is a mobile data standard built on 2G networks. It enabl
 
 UMTS, known as 3G, brought faster internet and improved voice quality. It enabled:
 
-- Better web browsing  
-- Video calling  
-- Music/video streaming  
-- Support for more advanced mobile apps (e.g., Facebook, YouTube)  
+- Better web browsing  
+- Video calling  
+- Music/video streaming  
+- Support for more advanced mobile apps (e.g., Facebook, YouTube)  
 
 Speeds were typically up to 384 Kbps, and up to 42 Mbps with later upgrades (like HSPA+).
 
@@ -239,10 +237,10 @@ LTE is the 3GPP radio-access technology used in 4G mobile broadband deployments.
 
 LTE supports:
 
-- HD video streaming  
-- Online gaming  
-- Smooth app usage  
-- VoIP (e.g., WhatsApp, FaceTime)  
+- HD video streaming  
+- Online gaming  
+- Smooth app usage  
+- VoIP (e.g., WhatsApp, FaceTime)  
 
 Typical speeds can reach 100+ Mbps, with some versions offering even more. LTE powers modern smartphone use including Netflix, cloud apps, social media, and more.
 
@@ -254,9 +252,9 @@ Typical speeds can reach 100+ Mbps, with some versions offering even more. LTE p
 
 5G benefits applications that require high reliability and speed, such as:
 
-- Self-driving cars  
-- Advanced cloud gaming  
-- Live-streaming media  
+- Self-driving cars  
+- Advanced cloud gaming  
+- Live-streaming media  
 - Smart cities and IoT
 
 
@@ -349,7 +347,7 @@ IMSI is a unique number stored on your SIM card that mobile networks use to iden
 - MNC: identifies a mobile network within the MCC.
 - MSIN: identifies the subscription within that operator's numbering space.
 
-The total IMSI length and the MNC's two- or three-digit length depend on the assigned numbering plan. Avoid publishing real subscriber IMSIs.
+The total IMSI length and the MNC's two- or three-digit length depend on the assigned numbering plan.
 
 
 ### EIR (Equipment Identity Register)
@@ -415,12 +413,12 @@ Connects LTE subscribers to external packet data networks and supports functions
 ### 3G vs 4G Core Comparison
 
 - **3G:**  
-  - SGSN ≈ Mobility, routing  
-  - GGSN ≈ Internet gateway  
+  - SGSN ≈ Mobility, routing  
+  - GGSN ≈ Internet gateway  
 - **4G:**  
-  - SGW ≈ SGSN  
+  - SGW ≈ SGSN  
 
-  - PGW ≈ GGSN
+  - PGW ≈ GGSN
 
 
 ### VLR (Visitor Location Register)
